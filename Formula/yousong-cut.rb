@@ -1,6 +1,8 @@
 class YousongCut < Formula
   desc "Zero-dependency FFmpeg video loudness, letterbox & trailing-flash audit CLI"
   homepage "https://github.com/JokesLin/yousong-cut"
+  url "https://github.com/JokesLin/yousong-cut/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "556cc9a3b1d491e827dab1662abef67d02915fa208cc03c28bb5adb863bfe1be"
   head "https://github.com/JokesLin/yousong-cut.git", branch: "main"
   license "MIT"
 

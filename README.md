@@ -8,18 +8,18 @@ Official Homebrew Tap for [JokesLin](https://github.com/JokesLin)'s lightweight 
 brew tap JokesLin/tap
 ```
 
-### Install QuickBar (macOS Selection AI Toolbar)
+### Install QuickBar (macOS Selection AI Toolbar — Universal 2)
 
 ```bash
 brew install --cask JokesLin/tap/quickbar
 ```
 
-> QuickBar is ad-hoc signed; this Cask automatically clears the quarantine attribute on install. Grant **Accessibility** permission in *System Settings → Privacy & Security → Accessibility* on first launch.
+> Supports both Apple Silicon (`arm64`) and Intel (`x86_64`) on macOS 13+. QuickBar is ad-hoc signed; this Cask automatically clears the quarantine attribute on install. Grant **Accessibility** permission in *System Settings → Privacy & Security → Accessibility* on first launch.
 
 ### Install `yousong-audit` CLI (`yousong-cut`)
 
 ```bash
-brew install --HEAD JokesLin/tap/yousong-cut
+brew install JokesLin/tap/yousong-cut
 yousong-audit /path/to/video.mp4
 ```
 

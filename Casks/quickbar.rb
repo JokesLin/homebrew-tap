@@ -1,14 +1,13 @@
 cask "quickbar" do
-  version "1.2.0"
-  sha256 "bd152a3fc56af13253baab12e695bec4ed7bfa8c01133c38c68cf80c007f4a67"
+  version "1.4.0"
+  sha256 "cf854e785cb4ba968eaea7c70c73af46aac51077a30458ffddab1535bc6c4fca"
 
-  url "https://github.com/JokesLin/quickbar/releases/download/v#{version}/QuickBar-v#{version}-macOS-arm64.zip"
+  url "https://github.com/JokesLin/quickbar/releases/download/v#{version}/QuickBar-v#{version}-macOS-universal.zip"
   name "QuickBar"
-  desc "Lightweight native Swift/AppKit macOS selection AI toolbar"
+  desc "Lightweight native Swift/AppKit macOS selection AI toolbar (Universal 2)"
   homepage "https://github.com/JokesLin/quickbar"
 
   depends_on macos: ">= :ventura"
-  depends_on arch: :arm64
 
   app "QuickBar.app"
 
