@@ -1,0 +1,22 @@
+name: Tap CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate Ruby syntax for all Casks and Formulae
+        run: |
+          for f in Casks/*.rb Formula/*.rb; do
+            [ -f "$f" ] || continue
+            echo "Checking $f"
+            ruby -c "$f"
+          done

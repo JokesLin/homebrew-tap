@@ -16,11 +16,19 @@ brew install --cask JokesLin/tap/quickbar
 
 > QuickBar is ad-hoc signed; this Cask automatically clears the quarantine attribute on install. Grant **Accessibility** permission in *System Settings → Privacy & Security → Accessibility* on first launch.
 
+### Install `yousong-audit` CLI (`yousong-cut`)
+
+```bash
+brew install --HEAD JokesLin/tap/yousong-cut
+yousong-audit /path/to/video.mp4
+```
+
+Automatically installs `ffmpeg` and provides the global `yousong-audit` command for EBU R128 loudness, 2.39:1 letterbox symmetry, VFR, and trailing-flash checks.
+
 ### Other Native macOS Tools
 
 - **[micloud-finder](https://github.com/JokesLin/micloud-finder)** — Native macOS Finder File Provider extension for Xiaomi Cloud Drive (installs via `./scripts/install.sh --with-guard` because File Provider extensions require local bundle registration and signing).
 - **[apple-music-folder-sync](https://github.com/JokesLin/apple-music-folder-sync)** — Sync local/mounted MP3 folders into Apple Music playlists with automatic cover art repair.
-- **[yousong-cut](https://github.com/JokesLin/yousong-cut)** — Zero-dependency FFmpeg video audit CLI & AI Agent skill.
 
 ## License
 
