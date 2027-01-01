@@ -1,6 +1,6 @@
 cask "quickbar" do
-  version "1.1.0"
-  sha256 "43a3f402422f3a2c3589e6e31f6f8455973b3f2f783e2066458290f8826c0c1d"
+  version "1.2.0"
+  sha256 "bd152a3fc56af13253baab12e695bec4ed7bfa8c01133c38c68cf80c007f4a67"
 
   url "https://github.com/JokesLin/quickbar/releases/download/v#{version}/QuickBar-v#{version}-macOS-arm64.zip"
   name "QuickBar"
